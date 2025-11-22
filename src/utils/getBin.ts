@@ -1,0 +1,13 @@
+export const getBin = {
+  VISA: "456063",
+  VISA_ELECTRON: "456074",
+  MASTERCARD: "270172",
+  MAESTRO: "270134",
+  "AMERICAN EXPRESS": "3",
+  HIPER: "5",
+  "DINERS CLUB": "33",
+  SICREDI: "35",
+  ELO: "3133",
+  DISCOVER: "44",
+  JCB: "43",
+};

@@ -1,0 +1,44 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import React from "react";
+import { PostCardProps } from "./PostCardProps.types";
+
+export const PostCard = ({
+  image,
+  url,
+  alt,
+  title,
+  previewDescription,
+  date,
+  tags,
+}: PostCardProps) => {
+  return (
+    <Link href={url} className="flex p-4 shadow flex-col gap-8 rounded-lg">
+      <Image
+        className="object-cover rounded-lg w-full h-[200px]"
+        src={image}
+        width={1280}
+        height={1280}
+        alt={alt}
+      />
+      <div className="flex flex-col gap-3">
+        <span className="text-xs text-title">
+          {new Date(date).toLocaleDateString("pt-BR")}
+        </span>
+        <strong className="text-title text-2xl font-semibold">{title}</strong>
+        <p className="text-title text-sm font-semibold">{previewDescription}</p>
+        <div className="flex gap-2 mt-4">
+          {tags.map((tag: string) => (
+            <span
+              key={tag}
+              className="bg-gray-200 relative z-10 text-gray-900 text-xs px-2 py-1 rounded-full"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+      </div>
+    </Link>
+  );
+};

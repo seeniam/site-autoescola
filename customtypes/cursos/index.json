@@ -1,0 +1,117 @@
+{
+  "format": "custom",
+  "id": "cursos",
+  "label": "Cursos publicados",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "cursos": {
+        "type": "Group",
+        "config": {
+          "label": "Cursos",
+          "repeat": true,
+          "fields": {
+            "nome": {
+              "type": "Text",
+              "config": {
+                "label": "Nome",
+                "placeholder": "Nome do curso"
+              }
+            },
+            "carga_horaria": {
+              "type": "Number",
+              "config": {
+                "label": "Carga horária",
+                "placeholder": "Carga horária do curso"
+              }
+            },
+            "price": {
+              "type": "Number",
+              "config": {
+                "label": "Preço",
+                "placeholder": "Preço do curso"
+              }
+            },
+            "descricao": {
+              "type": "Text",
+              "config": {
+                "label": "Descrição",
+                "placeholder": "Descrição do curso"
+              }
+            },
+            "conteudo": {
+              "type": "StructuredText",
+              "config": {
+                "label": "Conteúdo",
+                "placeholder": "Conteúdo do curso",
+                "allowTargetBlank": true,
+                "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+              }
+            },
+            "imagem": {
+              "type": "Image",
+              "config": {
+                "label": "Imagem",
+                "constraint": {},
+                "thumbnails": []
+              }
+            },
+            "tipo_de_curso": {
+              "type": "Select",
+              "config": {
+                "label": "Tipo de curso",
+                "placeholder": "Qual o tipo desse curso?",
+                "options": [
+                  "Reciclagem",
+                  "Renovação",
+                  "Atualização",
+                  "Especializados",
+                  "Livres",
+                  "Habilitação"
+                ],
+                "default_value": "Reciclagem"
+              }
+            },
+            "requisitos": {
+              "type": "StructuredText",
+              "config": {
+                "label": "Requisitos",
+                "placeholder": "Lista de requisitos para o curso",
+                "allowTargetBlank": true,
+                "multi": "strong,em,list-item,o-list-item,paragraph"
+              }
+            },
+            "codigo": {
+              "type": "Text",
+              "config": {
+                "label": "Código",
+                "placeholder": "NÃO ALTERE ESSE DADO"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Configurações": {
+      "preco_comparativo": {
+        "type": "Boolean",
+        "config": {
+          "label": "Preço comparativo",
+          "placeholder_false": "Não mostrar",
+          "placeholder_true": "Mostrar",
+          "default_value": true
+        }
+      },
+      "permitir_compra_curso_no_site": {
+        "type": "Boolean",
+        "config": {
+          "label": "Comprar no site",
+          "placeholder_false": "Levar o Lead ao WhatsApp",
+          "placeholder_true": "Comprar no site",
+          "default_value": false
+        }
+      }
+    }
+  }
+}

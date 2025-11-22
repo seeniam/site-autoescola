@@ -1,0 +1,165 @@
+{
+  "format": "custom",
+  "id": "pagina_de_matricula",
+  "label": "Página de matrícula",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Cabeçalho": {
+      "cor_de_fundo_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      }
+    },
+    "Descrição": {
+      "cor_de_fundo_descricao": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_descricao": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "Benefícios": {
+      "cor_de_fundo_beneficios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_beneficios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "Conteúdo": {
+      "cor_de_fundo_conteudo": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_conteudo": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "Professores": {
+      "cor_de_fundo_professores": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_professores": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "CTA": {
+      "cor_de_fundo_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "FAQ": {
+      "cor_de_fundo_faq": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_faq": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_faq_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo cta",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cta_faq": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto CTA",
+          "placeholder": ""
+        }
+      }
+    },
+    "Card Flutuante": {
+      "cor_de_fundo_card_flutuante": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_card_flutuante": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_card_flutuante": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      }
+    }
+  }
+}

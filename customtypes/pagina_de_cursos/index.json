@@ -1,0 +1,86 @@
+{
+  "format": "custom",
+  "id": "pagina_de_cursos",
+  "label": "Página de cursos",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "slides": {
+        "type": "Group",
+        "config": {
+          "label": "Slides",
+          "repeat": true,
+          "fields": {
+            "titulo": {
+              "type": "Text",
+              "config": {
+                "label": "Título",
+                "placeholder": "Título do slide"
+              }
+            },
+            "descricao": {
+              "type": "StructuredText",
+              "config": {
+                "label": "Descrição",
+                "placeholder": "Descrição do slide",
+                "allowTargetBlank": true,
+                "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,o-list-item,rtl,embed,list-item"
+              }
+            },
+            "link": {
+              "type": "Link",
+              "config": {
+                "label": "Link",
+                "placeholder": "Link do botão de matrícula",
+                "select": null,
+                "allowTargetBlank": false,
+                "allowText": false,
+                "repeat": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "CTA": {
+      "cor_de_fundo_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo CTA",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto CTA",
+          "placeholder": ""
+        }
+      }
+    },
+    "Lista de Cursos": {
+      "cor_de_fundo_lista_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_lista_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_lista_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      }
+    }
+  }
+}

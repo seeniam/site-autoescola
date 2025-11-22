@@ -1,0 +1,133 @@
+{
+  "format": "custom",
+  "id": "servicos",
+  "label": "Mosaico de serviços",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "servicos": {
+        "type": "Group",
+        "config": {
+          "label": "Serviços",
+          "repeat": true,
+          "fields": {
+            "imagem": {
+              "type": "Image",
+              "config": {
+                "label": "Imagem",
+                "constraint": {},
+                "thumbnails": []
+              }
+            },
+            "nome": {
+              "type": "Text",
+              "config": {
+                "label": "Nome",
+                "placeholder": "Nome do serviço"
+              }
+            },
+            "descricao": {
+              "type": "Text",
+              "config": {
+                "label": "Descrição",
+                "placeholder": "Descrição do curso"
+              }
+            },
+            "price": {
+              "type": "Number",
+              "config": {
+                "label": "Preço",
+                "placeholder": "Preço do serviço"
+              }
+            },
+            "requisitos": {
+              "type": "StructuredText",
+              "config": {
+                "label": "Requisitos",
+                "placeholder": "Requisitos para o serviço",
+                "allowTargetBlank": true,
+                "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,embed,list-item,o-list-item,rtl"
+              }
+            },
+            "codigo": {
+              "type": "Text",
+              "config": {
+                "label": "Código",
+                "placeholder": "Código do curso"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Configurações": {
+      "preco_comparativo": {
+        "type": "Boolean",
+        "config": {
+          "label": "Preço comparativo",
+          "placeholder_false": "Não mostrar",
+          "placeholder_true": "Mostrar",
+          "default_value": true
+        }
+      },
+      "permitir_compra_servico_no_site": {
+        "type": "Boolean",
+        "config": {
+          "label": "Permitir compra de serviço no site?",
+          "placeholder_false": "Levar o Lead ao WhatsApp",
+          "placeholder_true": "Comprar no site",
+          "default_value": false
+        }
+      }
+    },
+    "Cabeçalho": {
+      "cor_de_fundo_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "Descrição": {
+      "cor_de_fundo_descricao": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_descricao": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "CTA": {
+      "cor_da_borda_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor da borda",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_cta": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      }
+    }
+  }
+}

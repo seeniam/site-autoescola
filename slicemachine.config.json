@@ -1,0 +1,6 @@
+{
+  "apiEndpoint": "https://stassessoria.prismic.io/api/v2",
+  "repositoryName": "stassessoria",
+  "adapter": "@slicemachine/adapter-next",
+  "libraries": ["./slices"]
+}

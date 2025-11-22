@@ -1,0 +1,956 @@
+{
+  "format": "custom",
+  "id": "configuracoes_do_site",
+  "label": "Configurações do site",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "nome_do_cfc": {
+        "type": "Text",
+        "config": {
+          "label": "Nome do CFC",
+          "placeholder": "Nome que vai aparecer no site"
+        }
+      },
+      "logo": {
+        "type": "Image",
+        "config": {
+          "label": "Logo",
+          "constraint": {
+            "width": null,
+            "height": null
+          },
+          "thumbnails": []
+        }
+      },
+      "cor_primaria": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do botão primário",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_dos_botoes_primarios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto dos botões primários",
+          "placeholder": ""
+        }
+      },
+      "cor_do_icone": {
+        "type": "Color",
+        "config": {
+          "label": "Cor dos icones",
+          "placeholder": ""
+        }
+      },
+      "cor_de_botao_whatsapp": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de botão WhatsApp",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_do_botao_whatsapp": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto do botão WhatsApp",
+          "placeholder": ""
+        }
+      },
+      "cor_secundaria": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do botão secundário",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_dos_botoes_secundarios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto dos botões secundários",
+          "placeholder": ""
+        }
+      },
+      "numero_de_whatsapp": {
+        "type": "Text",
+        "config": {
+          "label": "Número de WhatsApp",
+          "placeholder": "Preencha com DD e sem pontuação, EX: 1188774433"
+        }
+      },
+      "endereco": {
+        "type": "Text",
+        "config": {
+          "label": "Endereço",
+          "placeholder": "Endereço que será mostrado no site"
+        }
+      },
+      "link_do_facebook": {
+        "type": "Text",
+        "config": {
+          "label": "Link do Facebook",
+          "placeholder": "https://facebook.com.br"
+        }
+      },
+      "link_do_instagram": {
+        "type": "Text",
+        "config": {
+          "label": "Link do Instagram",
+          "placeholder": "https://instagram.com.br"
+        }
+      },
+      "link_do_linkedin": {
+        "type": "Text",
+        "config": {
+          "label": "Link do Linkedin",
+          "placeholder": "https://br.linkedin.com/"
+        }
+      },
+      "link_do_youtube": {
+        "type": "Text",
+        "config": {
+          "label": "Link do YouTube",
+          "placeholder": "https://youtube.com.br"
+        }
+      },
+      "telefone": {
+        "type": "Text",
+        "config": {
+          "label": "Telefone",
+          "placeholder": "Telefone"
+        }
+      },
+      "email": {
+        "type": "Text",
+        "config": {
+          "label": "Email",
+          "placeholder": "john@email.com"
+        }
+      },
+      "horario_de_funcionamento": {
+        "type": "Text",
+        "config": {
+          "label": "Horário de funcionamento",
+          "placeholder": "Segunda à sexta: 8h-12h e 13h-18h Sábados: 8h-12h"
+        }
+      },
+      "id_codigo_google_analytics": {
+        "type": "Text",
+        "config": {
+          "label": "ID Código Google Analytics",
+          "placeholder": "GTM-K99AAAAA"
+        }
+      },
+      "id_codigo_facebook": {
+        "type": "Text",
+        "config": {
+          "label": "ID Código Facebook",
+          "placeholder": "EX: 31851726330304050"
+        }
+      },
+      "dominio_do_site": {
+        "type": "Text",
+        "config": {
+          "label": "Dominio do site",
+          "placeholder": ""
+        }
+      }
+    },
+    "Configuração de parcelamento": {
+      "parcela_1": {
+        "type": "Boolean",
+        "config": {
+          "label": "1° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_2": {
+        "type": "Boolean",
+        "config": {
+          "label": "2° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_3": {
+        "type": "Boolean",
+        "config": {
+          "label": "3° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_4": {
+        "type": "Boolean",
+        "config": {
+          "label": "4° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_5": {
+        "type": "Boolean",
+        "config": {
+          "label": "5° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_6": {
+        "type": "Boolean",
+        "config": {
+          "label": "6° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_7": {
+        "type": "Boolean",
+        "config": {
+          "label": "7° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_8": {
+        "type": "Boolean",
+        "config": {
+          "label": "8° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_9": {
+        "type": "Boolean",
+        "config": {
+          "label": "9° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_10": {
+        "type": "Boolean",
+        "config": {
+          "label": "10° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_11": {
+        "type": "Boolean",
+        "config": {
+          "label": "11° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "parcela_12": {
+        "type": "Boolean",
+        "config": {
+          "label": "12° parcela",
+          "placeholder_false": "Com juros",
+          "placeholder_true": "Sem juros",
+          "default_value": true
+        }
+      },
+      "taxa_de_parcelamento": {
+        "type": "Number",
+        "config": {
+          "label": "Taxa de parcelamento",
+          "placeholder": "Taxa de parcelamento que será aplicado em parcelas com juros"
+        }
+      },
+      "tx_credito_a_vista_vmc": {
+        "type": "Number",
+        "config": {
+          "label": "Crédito a vista VISA/MASTER/CABAL",
+          "placeholder": "Taxa do crédito a vista - VISA/MASTER/CABAL"
+        }
+      },
+      "tx_parcelamento_vmc": {
+        "type": "Number",
+        "config": {
+          "label": "Tx Parcelamento VISA/MASTER/CABAL",
+          "placeholder": "Taxa de parcelamento - VISA/MASTER/CABAL - Em Até 6x"
+        }
+      },
+      "tx_parcelamento_vmc_plus": {
+        "type": "Number",
+        "config": {
+          "label": "Parcelamento 6x+ VISA/MASTER/CABAL",
+          "placeholder": "Taxa Cartões Acima de 6x - VISA/MASTER/CABAL"
+        }
+      },
+      "tx_credito_a_vista_elo": {
+        "type": "Number",
+        "config": {
+          "label": "Crédito a vista ELO",
+          "placeholder": "Taxa de crédito a vista - ELO"
+        }
+      },
+      "tx_parcelamento_elo": {
+        "type": "Number",
+        "config": {
+          "label": "Tx Parcelamento (ELO)",
+          "placeholder": "Taxa de parcelamento dos cartões ELO  - Em Até 6x"
+        }
+      },
+      "tx_parcelamento_elo_plus": {
+        "type": "Number",
+        "config": {
+          "label": "Parcelamento 6x+ ELO",
+          "placeholder": "Taxa de Parcelamento acima de 6x - ELO"
+        }
+      },
+      "tx_credito_a_vista_ha": {
+        "type": "Number",
+        "config": {
+          "label": "Crédito a vista HIPER/AMEX",
+          "placeholder": "Taxa de crédito a vista - HIPER/AMEX"
+        }
+      },
+      "tx_parcelamento_ha": {
+        "type": "Number",
+        "config": {
+          "label": "Tx Parcelamento (HIPER/AMEX)",
+          "placeholder": "Taxa de parcelamento dos cartões (HIPER/AMEX)  - Em Até 6x"
+        }
+      },
+      "tx_parcelamento_ha_plus": {
+        "type": "Number",
+        "config": {
+          "label": "Parcelamento 6x+ HIPER/AMEX",
+          "placeholder": "Taxa Parcelamento acima de 6x - HIPER/AMEX"
+        }
+      },
+      "taxa_de_antecipacao": {
+        "type": "Number",
+        "config": {
+          "label": "Taxa de antecipação",
+          "placeholder": "Taxa de antecipação de recebimento"
+        }
+      },
+      "parcelar_em_quantas_vezes": {
+        "type": "Group",
+        "config": {
+          "label": "Parcelar em quantas vezes?",
+          "repeat": false,
+          "fields": {
+            "aceitar_parcelamento_1x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 1x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_2x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 2x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_3x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 3x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_4x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 4x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_5x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 5x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_6x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 6x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_7x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 7x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_8x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 8x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_9x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 9x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_10x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 10x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_11x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 11x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            },
+            "aceitar_parcelamento_12x": {
+              "type": "Boolean",
+              "config": {
+                "label": "Aceitar parcelamento 12x",
+                "placeholder_false": "Não",
+                "placeholder_true": "Sim",
+                "default_value": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "Cabeçalho": {
+      "imagem_do_cabecalho": {
+        "type": "Image",
+        "config": {
+          "label": "Imagem do cabeçalho",
+          "constraint": {},
+          "thumbnails": []
+        }
+      },
+      "imagem_do_cabecalho_mobile": {
+        "type": "Image",
+        "config": {
+          "label": "Image do cabeçalho mobile",
+          "constraint": {},
+          "thumbnails": []
+        }
+      },
+      "titulo_do_cabecalho": {
+        "type": "Text",
+        "config": {
+          "label": "Título do cabeçalho",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_cabecalho": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      }
+    },
+    "Depoimentos": {
+      "titulo_depoimentos": {
+        "type": "Text",
+        "config": {
+          "label": "Título",
+          "placeholder": ""
+        }
+      },
+      "subtitulo_depoimentos": {
+        "type": "StructuredText",
+        "config": {
+          "label": "Subtítulo",
+          "placeholder": "",
+          "allowTargetBlank": true,
+          "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,embed,list-item,o-list-item,rtl"
+        }
+      },
+      "cor_de_fundo_depoimentos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_depoimentos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_card_depoimentos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo Card",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_card_depoimentos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto Card",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_depoimentos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      },
+      "depoimentos": {
+        "type": "Group",
+        "config": {
+          "label": "Depoimentos",
+          "repeat": true,
+          "fields": {
+            "nome": {
+              "type": "Text",
+              "config": {
+                "label": "Nome",
+                "placeholder": "Nome do cliente"
+              }
+            },
+            "comentario": {
+              "type": "Text",
+              "config": {
+                "label": "Comentário",
+                "placeholder": "Comentário do cliente"
+              }
+            },
+            "avaliacao": {
+              "type": "Number",
+              "config": {
+                "label": "Avaliação",
+                "placeholder": "Avaliação do cliente"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Benefícios": {
+      "cor_de_fundo_beneficios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_beneficios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_beneficios": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      },
+      "beneficios": {
+        "type": "Group",
+        "config": {
+          "label": "Beneficios",
+          "repeat": true,
+          "fields": {
+            "beneficio": {
+              "type": "Text",
+              "config": {
+                "label": "Benefício",
+                "placeholder": "Título do benefício"
+              }
+            },
+            "descricao": {
+              "type": "Text",
+              "config": {
+                "label": "Descrição",
+                "placeholder": "Descrição do benefício em poucas linhas"
+              }
+            }
+          }
+        }
+      }
+    },
+    "Sobre": {
+      "titulo_sobre_nos": {
+        "type": "Text",
+        "config": {
+          "label": "Título sobre nós",
+          "placeholder": ""
+        }
+      },
+      "imagem_sobre_nos": {
+        "type": "Image",
+        "config": {
+          "label": "Imagem sobre nós",
+          "constraint": {},
+          "thumbnails": []
+        }
+      },
+      "descricao_sobre_nos": {
+        "type": "Text",
+        "config": {
+          "label": "Descrição sobre nós",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_sobre_nos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_sobre_nos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_sobre_nos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      }
+    },
+    "Contato": {
+      "cor_de_fundo_contato": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_contato": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_contato": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      },
+      "titulo_contato": {
+        "type": "Text",
+        "config": {
+          "label": "Título",
+          "placeholder": ""
+        }
+      },
+      "subtitulo_contato": {
+        "type": "StructuredText",
+        "config": {
+          "label": "Subtítulo",
+          "placeholder": "",
+          "allowTargetBlank": true,
+          "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,embed,list-item,o-list-item,rtl"
+        }
+      },
+      "imagem_de_fundo_contato": {
+        "type": "Image",
+        "config": {
+          "label": "Imagem de fundo",
+          "constraint": {},
+          "thumbnails": []
+        }
+      }
+    },
+    "Barra de navegação": {
+      "navbar_cor_de_fundo": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "navbar_cor_do_texto": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "blog_ativado": {
+        "type": "Boolean",
+        "config": {
+          "label": "Blog",
+          "placeholder_false": "Blog inativo",
+          "placeholder_true": "Blog ativo",
+          "default_value": false
+        }
+      },
+      "link_de_agendamento": {
+        "type": "Link",
+        "config": {
+          "label": "Link de agendamento",
+          "placeholder": "Link do botão de agendamento",
+          "select": null,
+          "allowTargetBlank": true,
+          "allowText": true,
+          "repeat": false
+        }
+      },
+      "cor_de_fundo_do_botao_agendamento": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo do botão agendamento",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_do_botao_agendamento": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto do botão agendamento",
+          "placeholder": ""
+        }
+      }
+    },
+    "Serviços": {
+      "titulo_servicos": {
+        "type": "Text",
+        "config": {
+          "label": "Título",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_servicos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_servicos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_servicos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      },
+      "cor_do_card_servicos_par": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do card - Par",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_card_servicos_par": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto do Card - Par",
+          "placeholder": ""
+        }
+      },
+      "cor_do_card_servicos_impar": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do Card - Ímpar",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_card_servicos_impar": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto do Card - Ímpar",
+          "placeholder": ""
+        }
+      },
+      "mostrar_servicos": {
+        "type": "Boolean",
+        "config": {
+          "label": "Mostrar Serviços",
+          "placeholder_false": "Os serviços não vão aparecer",
+          "placeholder_true": "Os serviços vão aparecer",
+          "default_value": true
+        }
+      }
+    },
+    "Cursos": {
+      "titulo_cursos": {
+        "type": "Text",
+        "config": {
+          "label": "Título",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      },
+      "cor_de_destaque_cursos": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de destaque",
+          "placeholder": ""
+        }
+      }
+    },
+    "Mapa": {
+      "titulo_mapa": {
+        "type": "Text",
+        "config": {
+          "label": "Título",
+          "placeholder": ""
+        }
+      },
+      "cor_de_fundo_mapa": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_do_texto_mapa": {
+        "type": "Color",
+        "config": {
+          "label": "Cor do texto",
+          "placeholder": ""
+        }
+      },
+      "lista_de_contatos": {
+        "type": "Group",
+        "config": {
+          "label": "Lista de contatos",
+          "repeat": true,
+          "fields": {
+            "mapa_do_google_maps": {
+              "type": "Text",
+              "config": {
+                "label": "Mapa do Google Maps",
+                "placeholder": ""
+              }
+            },
+            "telefone": {
+              "type": "Text",
+              "config": {
+                "label": "Telefone",
+                "placeholder": ""
+              }
+            },
+            "email": {
+              "type": "Text",
+              "config": {
+                "label": "Email",
+                "placeholder": ""
+              }
+            },
+            "endereco": {
+              "type": "Text",
+              "config": {
+                "label": "Endereço",
+                "placeholder": ""
+              }
+            },
+            "horario_de_funcionamento": {
+              "type": "Text",
+              "config": {
+                "label": "Horário de funcionamento",
+                "placeholder": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    "Rodapé": {
+      "cor_de_fundo_rodape": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de fundo",
+          "placeholder": ""
+        }
+      },
+      "cor_de_texto_rodape": {
+        "type": "Color",
+        "config": {
+          "label": "Cor de texto",
+          "placeholder": ""
+        }
+      }
+    }
+  }
+}
