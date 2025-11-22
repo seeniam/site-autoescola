@@ -27,7 +27,7 @@ export const Footer = (props: Simplify<ConfiguracoesDoSiteDocumentData>) => {
           rel="noopener noreferrer"
           className="text-sm md:text-left text-center"
         >
-          Desenvolvido por UniCFC
+          Desenvolvido por Neemias Santos
         </a>
       </div>
     </footer>
